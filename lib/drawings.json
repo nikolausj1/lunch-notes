@@ -29005,5 +29005,148 @@
 "Christmas"
 ],
 "series": "Minions"
+},
+{
+"id": "d81b04a43ea",
+"imageSrc": "/notes/d81b04a43ea.webp",
+"thumbSrc": "/thumbs/d81b04a43ea.webp",
+"date": "2026-12-14",
+"dateSource": "written",
+"child": "Chase",
+"title": "Chicken Joe",
+"tags": [
+"Birds",
+"Movies",
+"Characters"
+],
+"series": "Surf's Up"
+},
+{
+"id": "dddd1a2d378",
+"imageSrc": "/notes/dddd1a2d378.webp",
+"thumbSrc": "/thumbs/dddd1a2d378.webp",
+"date": "2026-12-14",
+"dateSource": "written",
+"child": "Vinny",
+"title": "Chicken Joe",
+"tags": [
+"Birds",
+"Movies",
+"Characters"
+],
+"series": "Surf's Up"
+},
+{
+"id": "d76a6cba193",
+"imageSrc": "/notes/d76a6cba193.webp",
+"thumbSrc": "/thumbs/d76a6cba193.webp",
+"date": "2026-12-15",
+"dateSource": "written",
+"child": "Vinny",
+"title": "Wide-Eyed Squid",
+"tags": [
+"Ocean",
+"Movies"
+],
+"series": "Surf's Up"
+},
+{
+"id": "dd8ad608186",
+"imageSrc": "/notes/dd8ad608186.webp",
+"thumbSrc": "/thumbs/dd8ad608186.webp",
+"date": "2026-12-15",
+"dateSource": "written",
+"child": "Chase",
+"title": "Reggie Belafonte",
+"tags": [
+"Animals",
+"Movies",
+"Characters"
+],
+"series": "Surf's Up"
+},
+{
+"id": "d119718a897",
+"imageSrc": "/notes/d119718a897.webp",
+"thumbSrc": "/thumbs/d119718a897.webp",
+"date": "2026-12-16",
+"dateSource": "written",
+"child": "Vinny",
+"title": "Grumpy Rockhopper Penguin",
+"tags": [
+"Birds",
+"Movies",
+"Characters"
+],
+"series": "Surf's Up"
+},
+{
+"id": "dad6da009fd",
+"imageSrc": "/notes/dad6da009fd.webp",
+"thumbSrc": "/thumbs/dad6da009fd.webp",
+"date": "2026-12-16",
+"dateSource": "written",
+"child": "Chase",
+"title": "Cheerful Rockhopper Penguin",
+"tags": [
+"Birds",
+"Movies",
+"Characters"
+],
+"series": "Surf's Up"
+},
+{
+"id": "d4327b2cc48",
+"imageSrc": "/notes/d4327b2cc48.webp",
+"thumbSrc": "/thumbs/d4327b2cc48.webp",
+"date": "2026-12-17",
+"dateSource": "written",
+"child": "Vinny",
+"title": "Santa Hat Cactus",
+"tags": [
+"Nature",
+"Christmas"
+]
+},
+{
+"id": "dbeb80c26e5",
+"imageSrc": "/notes/dbeb80c26e5.webp",
+"thumbSrc": "/thumbs/dbeb80c26e5.webp",
+"date": "2026-12-17",
+"dateSource": "written",
+"child": "Chase",
+"title": "Grinning Santa Cactus",
+"tags": [
+"Nature",
+"Christmas"
+]
+},
+{
+"id": "d4e2b20409e",
+"imageSrc": "/notes/d4e2b20409e.webp",
+"thumbSrc": "/thumbs/d4e2b20409e.webp",
+"date": "2026-12-18",
+"dateSource": "written",
+"child": "Chase",
+"title": "Hermit Crab in a Santa Hat",
+"tags": [
+"Ocean",
+"Animals",
+"Christmas"
+]
+},
+{
+"id": "d8be225018f",
+"imageSrc": "/notes/d8be225018f.webp",
+"thumbSrc": "/thumbs/d8be225018f.webp",
+"date": "2026-12-18",
+"dateSource": "written",
+"child": "Vinny",
+"title": "Santa Hat Hermit Crab",
+"tags": [
+"Ocean",
+"Animals",
+"Christmas"
+]
 }
 ]
